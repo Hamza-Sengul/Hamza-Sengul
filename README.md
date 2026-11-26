@@ -119,6 +119,13 @@ Plus corporate websites for construction, cleaning and renovation companies — 
   <img src="https://streak-stats.demolab.com?user=Hamza-Sengul&hide_border=true&theme=tokyonight&background=0f172a" alt="GitHub streak" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hamza-Sengul/Hamza-Sengul/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Hamza-Sengul/Hamza-Sengul/output/snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
 ---
 
 <div align="center">
