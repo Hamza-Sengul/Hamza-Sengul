@@ -1,24 +1,133 @@
-![MasterHead](https://fiverr-res.cloudinary.com/images/q_auto,f_auto/gigs/258378139/original/cd74dfb7f578c34bda767e1fb47f23c4ab9c8dbd/do-html-css-js-cpp-c-python-django-node-and-java-projects.png)
-<h1 align="center">Hi 👋, I'm Hamza Şengül</h1>
-<h3 align="center">A passionate frontend developer from Türkiye</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **Python**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Hamza%20%C5%9Eeng%C3%BCl&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%20%40%20LESS%20Dijital&descAlignY=58&descSize=18" width="100%" alt="Hamza Şengül" />
 
-- 💬 Ask me about **Django, Html, Css, Python**
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=06B6D4&center=true&vCenter=true&width=620&lines=Building+products+businesses+actually+use.;Django+%C2%B7+React+%C2%B7+Swift+%C2%B7+Python+automation;QR+menus%2C+SEO+platforms%2C+AI+assistants%2C+3D+pipelines" alt="Typing SVG" /></a>
 
-- 📫 How to reach me **hamzasengul81@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hamza sengul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hamza sengul" height="30" width="40" /></a>
+<p>
+  <a href="https://lessdijital.com"><img src="https://img.shields.io/badge/LESS%20Dijital-lessdijital.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=06b6d4" alt="LESS Dijital" /></a>
+  <a href="mailto:hamzasengul81@gmail.com"><img src="https://img.shields.io/badge/E--posta-ileti%C5%9Fim-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Hamza-Sengul&style=for-the-badge&color=06b6d4&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dadgosthere&show_icons=true&locale=en&layout=compact" alt="dadgosthere" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dadgosthere&show_icons=true&locale=en" alt="dadgosthere" /></p>
+## 👋 About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dadgosthere&" alt="dadgosthere" /></p>
+I'm **Hamza**, a full-stack developer from Türkiye and the founder of **[LESS Dijital](https://lessdijital.com)** — a studio
+that designs and ships web platforms, SaaS products and automation tools for real businesses.
+I care about clean architecture, fast and accessible interfaces, and software that keeps working after launch day.
 
+> 🇹🇷 **Türkçe:** Türkiye'den full-stack geliştiriciyim ve **LESS Dijital**'in kurucusuyum. İşletmeler için web siteleri,
+> SaaS ürünleri, QR menü ve SEO platformları, mobil uygulamalar ve otomasyon araçları geliştiriyorum.
+
+```python
+class Hamza:
+    role      = "Full-Stack Developer & Founder @ LESS Dijital"
+    location  = "Türkiye 🇹🇷"
+    backend   = ["Python", "Django", "Django REST Framework", "Celery", "Redis"]
+    frontend  = ["React", "TypeScript", "Vite", "Tailwind", "GSAP"]
+    mobile    = ["React Native", "Expo", "SwiftUI"]
+    also      = ["Blender (bpy) → Unreal Engine 5", "Procedural video", "AI integrations"]
+    focus     = "Turning business problems into products that ship."
+```
+
+---
+
+## 🚀 What I build
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 LessQR
+QR menu & subscription platform for restaurants and cafés — business dashboard,
+ten menu layouts, versioned publishing and subscription billing.
+<br/>`Django` `SQLite` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 LessSeo
+Turkish SEO analysis & automation platform with a REST API,
+background workers, browser extension and WordPress integration.
+<br/>`Django` `DRF` `React 19` `TypeScript` `Celery` `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 JARVIS
+A native macOS menu-bar AI assistant — conversation, voice, screen analysis,
+system control, tasks and persistent memory.
+<br/>`Swift 6` `SwiftUI` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏗️ EFOR Kentsel Dönüşüm
+Urban-renewal company platform with a companion mobile app
+sharing the same models through a dedicated mobile API.
+<br/>`Django` `React Native` `Expo` `TypeScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍊 Orange Counting Prototype
+TÜBİTAK research prototype: upload a tree photo, count the visible
+oranges and see the annotated result on the same screen.
+<br/>`Django` `Computer Vision`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 Ya Olsaydı? & 🎮 UE5 Assets
+Fully code-generated science shorts (procedural graphics, synthetic music)
+and Blender scripts that build, bake and export game-ready UE5 assets.
+<br/>`Python` `NumPy` `ffmpeg` `Blender bpy`
+
+</td>
+</tr>
+</table>
+
+Plus corporate websites for construction, cleaning and renovation companies — booking, quote management, galleries and admin panels.
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,vite,tailwind,html,css&perline=9" alt="Web stack" /><br/>
+  <img src="https://skillicons.dev/icons?i=swift,java,spring,flask,nodejs,redis,sqlite,mysql,nginx&perline=9" alt="Backend & native" /><br/>
+  <img src="https://skillicons.dev/icons?i=linux,aws,git,github,githubactions,vscode,blender,unreal,figma&perline=9" alt="Tools" />
+</p>
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hamza-Sengul&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&bg_color=0f172a" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-Sengul&layout=compact&hide_border=true&theme=tokyonight&bg_color=0f172a&langs_count=8" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hamza-Sengul&hide_border=true&theme=tokyonight&background=0f172a" alt="GitHub streak" />
+</p>
+
+---
+
+<div align="center">
+
+### 🤝 Let's work together
+
+Need a website, a SaaS product or an automation for your business?<br/>
+**[lessdijital.com](https://lessdijital.com)** · **[hamzasengul81@gmail.com](mailto:hamzasengul81@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
+
+</div>
